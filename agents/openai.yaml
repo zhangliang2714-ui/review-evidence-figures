@@ -1,0 +1,4 @@
+interface:
+  display_name: "综述证据与科研拼图"
+  short_description: "材料化学综述的文献筛分、数据溯源、证据总结、科研拼图与引文核验"
+  default_prompt: "请用 $review-evidence-figures 整理综述证据，核对数据与引用，设计可追溯来源的配图，并保留原稿格式。"
